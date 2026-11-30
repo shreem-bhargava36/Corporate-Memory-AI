@@ -1,0 +1,12 @@
+node_modules/
+dist/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.env
+backend/.env
+data/
+*.db
+chroma/
+uploads/
+.DS_Store
