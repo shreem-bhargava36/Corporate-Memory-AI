@@ -64,6 +64,42 @@ Edit `backend/.env` and set `GEMINI_API_KEY` to a valid key. Restart the API. Th
 
 Other settings include `GEMINI_MODEL`, `DATABASE_PATH`, `UPLOAD_DIR`, `CHROMA_DIR`, `MAX_UPLOAD_MB`, `JWT_SECRET`, and `CORS_ORIGINS`. Defaults are suitable for local use. Keep `.env` private; never commit real keys.
 
+## Deploy the backend to Render with Docker
+
+The backend is a monolith at `backend/main.py`; its ASGI application is `app`. Its dependency file and Dockerfile are both inside `backend/`. The Dockerfile copies paths relative to its build context, so Render must use `backend/` as both the service root and Docker build context. The repository includes `render.yaml` to declare those settings explicitly. The previous `COPY ... not found` error means the deploy actually ran with a context that did not contain `requirements.txt` at its root (for example, the repository root rather than `backend/`), or it used stale service settings. Docker `COPY` sources are resolved against the build context, not against the Dockerfile's directory.
+
+For the existing Render web service, set:
+
+| Render setting | Value |
+| --- | --- |
+| Repository / branch | `shreem-bhargava36/Corporate-Memory-AI` / `main` |
+| Language | Docker |
+| Root Directory | `backend` |
+| Dockerfile Path | `Dockerfile` |
+| Docker Context Directory | `.` (relative to Root Directory; if this field is available) |
+| Health Check Path | `/api/health` |
+
+If the dashboard does not expose Docker Context Directory, the default context is the service Root Directory. Confirm the saved Root Directory is `backend`, then deploy the latest commit. Alternatively, use the repository root as the context by leaving Root Directory blank and setting Dockerfile Path to `backend/Dockerfile`, but the Dockerfile must then be rewritten to use `backend/requirements.txt`; do not mix those two path configurations. The included Blueprint uses the recommended `backend/` context.
+
+Set these service environment variables in Render (or let the included Blueprint create the non-secret values):
+
+| Variable | Value |
+| --- | --- |
+| `DATABASE_PATH` | `/data/corporate_memory.db` |
+| `UPLOAD_DIR` | `/data/uploads` |
+| `CHROMA_DIR` | `/data/chroma` |
+| `CORS_ORIGINS` | The exact deployed frontend origin, e.g. `https://your-frontend.onrender.com` (comma-separated origins if needed; no trailing slash) |
+| `GEMINI_API_KEY` | Optional Gemini key; enter it in Render's secret environment variable UI, never in Git |
+| `GEMINI_MODEL` | `gemini-3.8-flash` or another supported model |
+| `JWT_SECRET` | A private random value; generate locally with `python -c "import secrets; print(secrets.token_urlsafe(48))"` and paste it into Render |
+| `MAX_UPLOAD_MB` | `20` |
+
+Render supplies `PORT` at runtime. The container starts `uvicorn main:app` on `0.0.0.0:$PORT` (fallback port `10000`), and `/api/health` is the health endpoint. If the frontend is deployed separately, set its build-time `VITE_API_URL` to `https://<your-backend>.onrender.com/api`, then rebuild/redeploy the frontend. Set `CORS_ORIGINS` to that frontend's origin.
+
+The database, uploaded originals, Chroma index, and generated JWT secret all live under `/data` in the container. Render's filesystem is otherwise ephemeral. Free web services do not support persistent disks, so uploads, accounts, and indexes can disappear after a restart or deploy; free services may also sleep when idle. For persistent local-file storage, attach a paid Render disk mounted at `/data`. For a longer-lived deployment, use managed database/object storage and a vector store or keep Chroma on the persistent disk. The Docker image itself does not make data persistent.
+
+You can verify a successful deploy by opening `https://<your-backend>.onrender.com/api/health` and `https://<your-backend>.onrender.com/docs`. Health should return JSON with `status: "ok"` and the active AI mode.
+
 ## Verify the build
 
 From the project root:

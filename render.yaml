@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: corporate-memory-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_PATH
+        value: /data/corporate_memory.db
+      - key: UPLOAD_DIR
+        value: /data/uploads
+      - key: CHROMA_DIR
+        value: /data/chroma
+      - key: MAX_UPLOAD_MB
+        value: "20"
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: CORS_ORIGINS
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: JWT_SECRET
+        sync: false
