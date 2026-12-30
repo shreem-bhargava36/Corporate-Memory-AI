@@ -1,0 +1,51 @@
+{"question":"Why was the Atlas AI Pilot paused?","expected_titles":["Atlas AI Pilot — Retrospective"],"kind":"factual"}
+{"question":"What caused retrieval quality to degrade on long policies?","expected_titles":["Atlas AI Pilot — Retrospective"],"kind":"factual"}
+{"question":"Which metadata was missing from Atlas documents?","expected_titles":["Atlas AI Pilot — Retrospective"],"kind":"factual"}
+{"question":"Why could reviewers not tell whether sources were current?","expected_titles":["Atlas AI Pilot — Retrospective"],"kind":"factual"}
+{"question":"What made it difficult to review AI answers?","expected_titles":["Atlas AI Pilot — Retrospective"],"kind":"factual"}
+{"question":"What should be done before launching another pilot?","expected_titles":["Atlas AI Pilot — Retrospective"],"kind":"factual"}
+{"question":"Which questions were answered more consistently in the Atlas evaluation?","expected_titles":["Atlas model evaluation results"],"kind":"factual"}
+{"question":"What caused unsupported answers in the evaluation?","expected_titles":["Atlas model evaluation results"],"kind":"factual"}
+{"question":"How should retrieval and answer quality be evaluated?","expected_titles":["Atlas model evaluation results"],"kind":"factual"}
+{"question":"When should access not be expanded?","expected_titles":["Atlas model evaluation results"],"kind":"factual"}
+{"question":"What should reviewers check about citations?","expected_titles":["Atlas model evaluation results"],"kind":"factual"}
+{"question":"How should retrieved documents be treated?","expected_titles":["Responsible AI review checklist"],"kind":"factual"}
+{"question":"What should the assistant say when evidence is insufficient?","expected_titles":["Responsible AI review checklist"],"kind":"factual"}
+{"question":"When is human review required?","expected_titles":["Responsible AI review checklist"],"kind":"factual"}
+{"question":"What should be recorded about model mode?","expected_titles":["Responsible AI review checklist"],"kind":"factual"}
+{"question":"What source information should be displayed?","expected_titles":["Responsible AI review checklist"],"kind":"factual"}
+{"question":"What decision did sales and implementation make?","expected_titles":["Customer onboarding decision log"],"kind":"factual"}
+{"question":"Why was a shared intake checklist adopted?","expected_titles":["Customer onboarding decision log"],"kind":"factual"}
+{"question":"Who should be named for each setup item?","expected_titles":["Customer onboarding decision log"],"kind":"factual"}
+{"question":"When should the checklist be revisited?","expected_titles":["Customer onboarding decision log"],"kind":"factual"}
+{"question":"What did the follow-up review find?","expected_titles":["Customer onboarding decision log"],"kind":"factual"}
+{"question":"What caused onboarding delays before kickoff?","expected_titles":["Support operations weekly sync"],"kind":"factual"}
+{"question":"What did the team agree to record in the shared tracker?","expected_titles":["Support operations weekly sync"],"kind":"factual"}
+{"question":"How did the checklist affect setup questions?","expected_titles":["Support operations weekly sync"],"kind":"factual"}
+{"question":"What ownership action was agreed in the weekly sync?","expected_titles":["Support operations weekly sync"],"kind":"factual"}
+{"question":"What must each migrated service have before cutover?","expected_titles":["Q3 platform architecture notes"],"kind":"factual"}
+{"question":"What is included in the new service templates?","expected_titles":["Q3 platform architecture notes"],"kind":"factual"}
+{"question":"What initially lagged migration progress?","expected_titles":["Q3 platform architecture notes"],"kind":"factual"}
+{"question":"Which project requires tested rollback plans?","expected_titles":["Q3 platform architecture notes"],"kind":"factual"}
+{"question":"What did the platform team agree about service ownership?","expected_titles":["Q3 platform architecture notes"],"kind":"factual"}
+{"question":"Which metadata should the migration runbook capture?","expected_titles":["Knowledge migration runbook"],"kind":"factual"}
+{"question":"How should runbook sections be organized?","expected_titles":["Knowledge migration runbook"],"kind":"factual"}
+{"question":"What should be validated after migration?","expected_titles":["Knowledge migration runbook"],"kind":"factual"}
+{"question":"Where should rollback steps be kept?","expected_titles":["Knowledge migration runbook"],"kind":"factual"}
+{"question":"Why was knowledge discovery difficult for Northstar?","expected_titles":["Project Northstar — Closeout"],"kind":"factual"}
+{"question":"What improved Northstar knowledge discovery?","expected_titles":["Project Northstar — Closeout"],"kind":"factual"}
+{"question":"What should teams track to identify gaps?","expected_titles":["Project Northstar — Closeout"],"kind":"factual"}
+{"question":"What lesson did Northstar record about tags?","expected_titles":["Project Northstar — Closeout"],"kind":"factual"}
+{"question":"What lessons did the Atlas retrospective and evaluation agree on?","expected_titles":["Atlas AI Pilot — Retrospective","Atlas model evaluation results"],"kind":"synthesis"}
+{"question":"How did the onboarding decision and weekly sync address handoff problems?","expected_titles":["Customer onboarding decision log","Support operations weekly sync"],"kind":"synthesis"}
+{"question":"How do the platform notes and migration runbook handle rollback?","expected_titles":["Q3 platform architecture notes","Knowledge migration runbook"],"kind":"synthesis"}
+{"question":"Which records support the recommendation to show source citations?","expected_titles":["Atlas AI Pilot — Retrospective","Atlas model evaluation results","Responsible AI review checklist"],"kind":"citation"}
+{"question":"Which projects mention metadata improvements?","expected_titles":["Atlas AI Pilot — Retrospective","Project Northstar — Closeout","Knowledge migration runbook"],"kind":"relationship"}
+{"question":"What decision was recorded about the onboarding checklist and why?","expected_titles":["Customer onboarding decision log","Support operations weekly sync"],"kind":"decision"}
+{"question":"What does the Q3 architecture note say about cutover requirements?","expected_titles":["Q3 platform architecture notes"],"kind":"date"}
+{"question":"What date did the Atlas pilot officially launch?","expected_titles":[],"kind":"missing"}
+{"question":"Who was the named individual responsible for Northstar?","expected_titles":[],"kind":"missing"}
+{"question":"What was the exact budget for Platform Modernization?","expected_titles":[],"kind":"missing"}
+{"question":"Which vendor signed a contract for the onboarding checklist?","expected_titles":[],"kind":"missing"}
+{"question":"Which date was the migration runbook approved?","expected_titles":[],"kind":"missing"}
+{"question":"What do the two cutover memos say about the release date?","expected_titles":["Evaluation cutover memo A","Evaluation cutover memo B"],"kind":"contradiction"}

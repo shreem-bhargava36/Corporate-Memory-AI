@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/get-app", "destination": "/index.html" },
+    { "source": "/get-app/", "destination": "/index.html" }
+  ]
+}

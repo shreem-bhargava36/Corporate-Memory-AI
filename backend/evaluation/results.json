@@ -1,0 +1,2219 @@
+{
+  "configuration": "Offline SQLite retrieval, K=5, no Gemini or Chroma; two evaluation-only conflicting memos.",
+  "questions": 51,
+  "summary": {
+    "baseline": {
+      "precision_at_k": 0.2348,
+      "recall_at_k": 0.9928,
+      "reciprocal_rank": 0.9511,
+      "hit_at_k": 1.0,
+      "missing_question_returned_context": 1.0,
+      "missing_question_abstained": 0.0,
+      "faithfulness_word_overlap_proxy": 0.8274,
+      "answer_relevancy_word_overlap_proxy": 0.616,
+      "context_relevancy_proxy": 0.3072,
+      "citation_accuracy_proxy": 0.3072
+    },
+    "improved": {
+      "precision_at_k": 0.2348,
+      "recall_at_k": 0.9928,
+      "reciprocal_rank": 0.9783,
+      "hit_at_k": 1.0,
+      "missing_question_returned_context": 1.0,
+      "missing_question_abstained": 0.8,
+      "faithfulness_word_overlap_proxy": 0.618,
+      "answer_relevancy_word_overlap_proxy": 0.5283,
+      "context_relevancy_proxy": 0.4083,
+      "citation_accuracy_proxy": 0.4083
+    }
+  },
+  "results": [
+    {
+      "question": "Why was the Atlas AI Pilot paused?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8384615384615385,
+        "answer_relevancy_word_overlap_proxy": 0.8333333333333334,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.8333333333333334,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What caused retrieval quality to degrade on long policies?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.42857142857142855,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      },
+      "improved": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.42857142857142855,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      }
+    },
+    {
+      "question": "Which metadata was missing from Atlas documents?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Customer onboarding decision log",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.42857142857142855,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Customer onboarding decision log",
+          "Atlas model evaluation results",
+          "Project Northstar — Closeout",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.42857142857142855,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "Why could reviewers not tell whether sources were current?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Support operations weekly sync",
+          "Project Northstar — Closeout",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8320610687022901,
+        "answer_relevancy_word_overlap_proxy": 0.8888888888888888,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Support operations weekly sync",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.8888888888888888,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "What made it difficult to review AI answers?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.6,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      },
+      "improved": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Responsible AI review checklist",
+          "Atlas model evaluation results",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.6,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      }
+    },
+    {
+      "question": "What should be done before launching another pilot?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Support operations weekly sync",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.2857142857142857,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Support operations weekly sync",
+          "Responsible AI review checklist",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8314606741573034,
+        "answer_relevancy_word_overlap_proxy": 0.2857142857142857,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "Which questions were answered more consistently in the Atlas evaluation?",
+      "expected_titles": [
+        "Atlas model evaluation results"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective",
+          "Support operations weekly sync",
+          "Customer onboarding decision log",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8320610687022901,
+        "answer_relevancy_word_overlap_proxy": 0.8888888888888888,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.8888888888888888,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What caused unsupported answers in the evaluation?",
+      "expected_titles": [
+        "Atlas model evaluation results"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective",
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8384615384615385,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      }
+    },
+    {
+      "question": "How should retrieval and answer quality be evaluated?",
+      "expected_titles": [
+        "Atlas model evaluation results"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective",
+          "Responsible AI review checklist",
+          "Customer onboarding decision log",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.5714285714285714,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.5714285714285714,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      }
+    },
+    {
+      "question": "When should access not be expanded?",
+      "expected_titles": [
+        "Atlas model evaluation results"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Responsible AI review checklist",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8320610687022901,
+        "answer_relevancy_word_overlap_proxy": 0.6,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6956521739130435,
+        "answer_relevancy_word_overlap_proxy": 0.6,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      }
+    },
+    {
+      "question": "What should reviewers check about citations?",
+      "expected_titles": [
+        "Atlas model evaluation results"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      },
+      "improved": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      }
+    },
+    {
+      "question": "How should retrieved documents be treated?",
+      "expected_titles": [
+        "Responsible AI review checklist"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.4,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      },
+      "improved": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6458333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.4,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What should the assistant say when evidence is insufficient?",
+      "expected_titles": [
+        "Responsible AI review checklist"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Support operations weekly sync",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.75,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6458333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.625,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      }
+    },
+    {
+      "question": "When is human review required?",
+      "expected_titles": [
+        "Responsible AI review checklist"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Customer onboarding decision log",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.860655737704918,
+        "answer_relevancy_word_overlap_proxy": 0.75,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Atlas AI Pilot — Retrospective",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6458333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.75,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What should be recorded about model mode?",
+      "expected_titles": [
+        "Responsible AI review checklist"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Atlas model evaluation results",
+          "Evaluation cutover memo B"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8269230769230769,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      },
+      "improved": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Evaluation cutover memo B",
+          "Atlas model evaluation results"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8085106382978723,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What source information should be displayed?",
+      "expected_titles": [
+        "Responsible AI review checklist"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Responsible AI review checklist",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8611111111111112,
+        "answer_relevancy_word_overlap_proxy": 0.2,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      },
+      "improved": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Responsible AI review checklist",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.0,
+        "answer_relevancy_word_overlap_proxy": 0.0,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What decision did sales and implementation make?",
+      "expected_titles": [
+        "Customer onboarding decision log"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8384615384615385,
+        "answer_relevancy_word_overlap_proxy": 0.7142857142857143,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6428571428571429,
+        "answer_relevancy_word_overlap_proxy": 0.5714285714285714,
+        "context_relevancy_proxy": 1.0,
+        "citation_accuracy_proxy": 1.0
+      }
+    },
+    {
+      "question": "Why was a shared intake checklist adopted?",
+      "expected_titles": [
+        "Customer onboarding decision log"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Atlas AI Pilot — Retrospective",
+          "Support operations weekly sync",
+          "Responsible AI review checklist",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8333333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.8333333333333334,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Responsible AI review checklist",
+          "Project Northstar — Closeout",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7375,
+        "answer_relevancy_word_overlap_proxy": 0.8333333333333334,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "Who should be named for each setup item?",
+      "expected_titles": [
+        "Customer onboarding decision log"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Atlas model evaluation results",
+          "Q3 platform architecture notes",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8114754098360656,
+        "answer_relevancy_word_overlap_proxy": 0.7142857142857143,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Q3 platform architecture notes",
+          "Atlas model evaluation results"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7375,
+        "answer_relevancy_word_overlap_proxy": 0.7142857142857143,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      }
+    },
+    {
+      "question": "When should the checklist be revisited?",
+      "expected_titles": [
+        "Customer onboarding decision log"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Support operations weekly sync",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Customer onboarding decision log",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.25,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8373983739837398,
+        "answer_relevancy_word_overlap_proxy": 0.6,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.0,
+        "answer_relevancy_word_overlap_proxy": 0.2,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What did the follow-up review find?",
+      "expected_titles": [
+        "Customer onboarding decision log"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Customer onboarding decision log",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8384615384615385,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Responsible AI review checklist",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6428571428571429,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What caused onboarding delays before kickoff?",
+      "expected_titles": [
+        "Support operations weekly sync"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Responsible AI review checklist",
+          "Customer onboarding decision log",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8559322033898306,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Support operations weekly sync",
+          "Customer onboarding decision log",
+          "Atlas AI Pilot — Retrospective",
+          "Responsible AI review checklist",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.631578947368421,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "What did the team agree to record in the shared tracker?",
+      "expected_titles": [
+        "Support operations weekly sync"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Customer onboarding decision log",
+          "Q3 platform architecture notes",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8333333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.75,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Support operations weekly sync",
+          "Project Northstar — Closeout",
+          "Customer onboarding decision log",
+          "Knowledge migration runbook",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8037383177570093,
+        "answer_relevancy_word_overlap_proxy": 0.75,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "How did the checklist affect setup questions?",
+      "expected_titles": [
+        "Support operations weekly sync"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Support operations weekly sync",
+          "Customer onboarding decision log",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8333333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.7142857142857143,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Support operations weekly sync",
+          "Customer onboarding decision log",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7375,
+        "answer_relevancy_word_overlap_proxy": 0.5714285714285714,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      }
+    },
+    {
+      "question": "What ownership action was agreed in the weekly sync?",
+      "expected_titles": [
+        "Support operations weekly sync"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Q3 platform architecture notes",
+          "Atlas model evaluation results",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.84,
+        "answer_relevancy_word_overlap_proxy": 0.75,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Support operations weekly sync",
+          "Q3 platform architecture notes",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.75,
+        "answer_relevancy_word_overlap_proxy": 0.75,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What must each migrated service have before cutover?",
+      "expected_titles": [
+        "Q3 platform architecture notes"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8449612403100775,
+        "answer_relevancy_word_overlap_proxy": 0.875,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B",
+          "Customer onboarding decision log",
+          "Atlas model evaluation results"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6415094339622641,
+        "answer_relevancy_word_overlap_proxy": 0.875,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "What is included in the new service templates?",
+      "expected_titles": [
+        "Q3 platform architecture notes"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Customer onboarding decision log",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8449612403100775,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6415094339622641,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 1.0,
+        "citation_accuracy_proxy": 1.0
+      }
+    },
+    {
+      "question": "What initially lagged migration progress?",
+      "expected_titles": [
+        "Q3 platform architecture notes"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7361111111111112,
+        "answer_relevancy_word_overlap_proxy": 0.8,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6415094339622641,
+        "answer_relevancy_word_overlap_proxy": 0.8,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      }
+    },
+    {
+      "question": "Which project requires tested rollback plans?",
+      "expected_titles": [
+        "Q3 platform architecture notes"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Support operations weekly sync",
+          "Knowledge migration runbook",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7941176470588235,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Knowledge migration runbook",
+          "Support operations weekly sync",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6415094339622641,
+        "answer_relevancy_word_overlap_proxy": 0.3333333333333333,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      }
+    },
+    {
+      "question": "What did the platform team agree about service ownership?",
+      "expected_titles": [
+        "Q3 platform architecture notes"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Customer onboarding decision log",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8449612403100775,
+        "answer_relevancy_word_overlap_proxy": 0.7777777777777778,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Atlas model evaluation results",
+          "Project Northstar — Closeout",
+          "Atlas AI Pilot — Retrospective",
+          "Evaluation cutover memo A"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8125,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "Which metadata should the migration runbook capture?",
+      "expected_titles": [
+        "Knowledge migration runbook"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Q3 platform architecture notes",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8378378378378378,
+        "answer_relevancy_word_overlap_proxy": 0.5714285714285714,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Q3 platform architecture notes",
+          "Project Northstar — Closeout",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7361111111111112,
+        "answer_relevancy_word_overlap_proxy": 0.5714285714285714,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      }
+    },
+    {
+      "question": "How should runbook sections be organized?",
+      "expected_titles": [
+        "Knowledge migration runbook"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8347107438016529,
+        "answer_relevancy_word_overlap_proxy": 0.4,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      },
+      "improved": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Q3 platform architecture notes",
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.5777777777777777,
+        "answer_relevancy_word_overlap_proxy": 0.4,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      }
+    },
+    {
+      "question": "What should be validated after migration?",
+      "expected_titles": [
+        "Knowledge migration runbook"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Atlas AI Pilot — Retrospective",
+          "Customer onboarding decision log",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8362068965517241,
+        "answer_relevancy_word_overlap_proxy": 0.4,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      },
+      "improved": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Q3 platform architecture notes",
+          "Customer onboarding decision log",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.5777777777777777,
+        "answer_relevancy_word_overlap_proxy": 0.4,
+        "context_relevancy_proxy": 0.25,
+        "citation_accuracy_proxy": 0.25
+      }
+    },
+    {
+      "question": "Where should rollback steps be kept?",
+      "expected_titles": [
+        "Knowledge migration runbook"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7361111111111112,
+        "answer_relevancy_word_overlap_proxy": 0.4,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7361111111111112,
+        "answer_relevancy_word_overlap_proxy": 0.4,
+        "context_relevancy_proxy": 0.5,
+        "citation_accuracy_proxy": 0.5
+      }
+    },
+    {
+      "question": "Why was knowledge discovery difficult for Northstar?",
+      "expected_titles": [
+        "Project Northstar — Closeout"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Project Northstar — Closeout",
+          "Atlas AI Pilot — Retrospective",
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.848,
+        "answer_relevancy_word_overlap_proxy": 0.8571428571428571,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Project Northstar — Closeout",
+          "Atlas AI Pilot — Retrospective",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8125,
+        "answer_relevancy_word_overlap_proxy": 0.8571428571428571,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What improved Northstar knowledge discovery?",
+      "expected_titles": [
+        "Project Northstar — Closeout"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Project Northstar — Closeout",
+          "Atlas AI Pilot — Retrospective",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8448275862068966,
+        "answer_relevancy_word_overlap_proxy": 0.8,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      },
+      "improved": {
+        "titles": [
+          "Project Northstar — Closeout",
+          "Knowledge migration runbook",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6226415094339622,
+        "answer_relevancy_word_overlap_proxy": 0.8,
+        "context_relevancy_proxy": 0.3333333333333333,
+        "citation_accuracy_proxy": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What should teams track to identify gaps?",
+      "expected_titles": [
+        "Project Northstar — Closeout"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6226415094339622,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 1.0,
+        "citation_accuracy_proxy": 1.0
+      },
+      "improved": {
+        "titles": [
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6226415094339622,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 1.0,
+        "citation_accuracy_proxy": 1.0
+      }
+    },
+    {
+      "question": "What lesson did Northstar record about tags?",
+      "expected_titles": [
+        "Project Northstar — Closeout"
+      ],
+      "kind": "factual",
+      "baseline": {
+        "titles": [
+          "Project Northstar — Closeout",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8461538461538461,
+        "answer_relevancy_word_overlap_proxy": 0.7142857142857143,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Project Northstar — Closeout",
+          "Atlas model evaluation results",
+          "Knowledge migration runbook",
+          "Support operations weekly sync",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6226415094339622,
+        "answer_relevancy_word_overlap_proxy": 0.42857142857142855,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "What lessons did the Atlas retrospective and evaluation agree on?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective",
+        "Atlas model evaluation results"
+      ],
+      "kind": "synthesis",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8384615384615385,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.4,
+        "citation_accuracy_proxy": 0.4
+      },
+      "improved": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.6666666666666666,
+        "context_relevancy_proxy": 0.6666666666666666,
+        "citation_accuracy_proxy": 0.6666666666666666
+      }
+    },
+    {
+      "question": "How did the onboarding decision and weekly sync address handoff problems?",
+      "expected_titles": [
+        "Customer onboarding decision log",
+        "Support operations weekly sync"
+      ],
+      "kind": "synthesis",
+      "baseline": {
+        "titles": [
+          "Support operations weekly sync",
+          "Customer onboarding decision log",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8333333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.7272727272727273,
+        "context_relevancy_proxy": 0.4,
+        "citation_accuracy_proxy": 0.4
+      },
+      "improved": {
+        "titles": [
+          "Support operations weekly sync",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.631578947368421,
+        "answer_relevancy_word_overlap_proxy": 0.5454545454545454,
+        "context_relevancy_proxy": 1.0,
+        "citation_accuracy_proxy": 1.0
+      }
+    },
+    {
+      "question": "How do the platform notes and migration runbook handle rollback?",
+      "expected_titles": [
+        "Q3 platform architecture notes",
+        "Knowledge migration runbook"
+      ],
+      "kind": "synthesis",
+      "baseline": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Knowledge migration runbook",
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7941176470588235,
+        "answer_relevancy_word_overlap_proxy": 0.7777777777777778,
+        "context_relevancy_proxy": 0.4,
+        "citation_accuracy_proxy": 0.4
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Knowledge migration runbook",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B",
+          "Support operations weekly sync"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7361111111111112,
+        "answer_relevancy_word_overlap_proxy": 0.7777777777777778,
+        "context_relevancy_proxy": 0.4,
+        "citation_accuracy_proxy": 0.4
+      }
+    },
+    {
+      "question": "Which records support the recommendation to show source citations?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective",
+        "Atlas model evaluation results",
+        "Responsible AI review checklist"
+      ],
+      "kind": "citation",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Knowledge migration runbook",
+          "Responsible AI review checklist",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8347107438016529,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 0.6,
+        "citation_accuracy_proxy": 0.6
+      },
+      "improved": {
+        "titles": [
+          "Atlas model evaluation results",
+          "Atlas AI Pilot — Retrospective",
+          "Knowledge migration runbook",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.801980198019802,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": 0.75,
+        "citation_accuracy_proxy": 0.75
+      }
+    },
+    {
+      "question": "Which projects mention metadata improvements?",
+      "expected_titles": [
+        "Atlas AI Pilot — Retrospective",
+        "Project Northstar — Closeout",
+        "Knowledge migration runbook"
+      ],
+      "kind": "relationship",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Project Northstar — Closeout"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8125,
+        "answer_relevancy_word_overlap_proxy": 0.2,
+        "context_relevancy_proxy": 1.0,
+        "citation_accuracy_proxy": 1.0
+      },
+      "improved": {
+        "titles": [
+          "Project Northstar — Closeout",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.0,
+        "answer_relevancy_word_overlap_proxy": 0.0,
+        "context_relevancy_proxy": 1.0,
+        "citation_accuracy_proxy": 1.0
+      }
+    },
+    {
+      "question": "What decision was recorded about the onboarding checklist and why?",
+      "expected_titles": [
+        "Customer onboarding decision log",
+        "Support operations weekly sync"
+      ],
+      "kind": "decision",
+      "baseline": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8333333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.6,
+        "context_relevancy_proxy": 0.4,
+        "citation_accuracy_proxy": 0.4
+      },
+      "improved": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Evaluation cutover memo B",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7375,
+        "answer_relevancy_word_overlap_proxy": 0.6,
+        "context_relevancy_proxy": 0.4,
+        "citation_accuracy_proxy": 0.4
+      }
+    },
+    {
+      "question": "What does the Q3 architecture note say about cutover requirements?",
+      "expected_titles": [
+        "Q3 platform architecture notes"
+      ],
+      "kind": "date",
+      "baseline": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Atlas model evaluation results",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.8055555555555556,
+        "answer_relevancy_word_overlap_proxy": 0.4444444444444444,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.6415094339622641,
+        "answer_relevancy_word_overlap_proxy": 0.3333333333333333,
+        "context_relevancy_proxy": 0.2,
+        "citation_accuracy_proxy": 0.2
+      }
+    },
+    {
+      "question": "What date did the Atlas pilot officially launch?",
+      "expected_titles": [],
+      "kind": "missing",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Knowledge migration runbook",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": false,
+        "faithfulness_word_overlap_proxy": 0.8347107438016529,
+        "answer_relevancy_word_overlap_proxy": 0.625,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      },
+      "improved": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B",
+          "Knowledge migration runbook"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": true,
+        "faithfulness_word_overlap_proxy": 0.0,
+        "answer_relevancy_word_overlap_proxy": 0.125,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      }
+    },
+    {
+      "question": "Who was the named individual responsible for Northstar?",
+      "expected_titles": [],
+      "kind": "missing",
+      "baseline": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Project Northstar — Closeout",
+          "Atlas model evaluation results"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": false,
+        "faithfulness_word_overlap_proxy": 0.8333333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      },
+      "improved": {
+        "titles": [
+          "Responsible AI review checklist",
+          "Project Northstar — Closeout",
+          "Support operations weekly sync",
+          "Customer onboarding decision log"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": true,
+        "faithfulness_word_overlap_proxy": 0.0,
+        "answer_relevancy_word_overlap_proxy": 0.125,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      }
+    },
+    {
+      "question": "What was the exact budget for Platform Modernization?",
+      "expected_titles": [],
+      "kind": "missing",
+      "baseline": {
+        "titles": [
+          "Atlas AI Pilot — Retrospective",
+          "Q3 platform architecture notes",
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Evaluation cutover memo A"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": false,
+        "faithfulness_word_overlap_proxy": 0.8492063492063492,
+        "answer_relevancy_word_overlap_proxy": 0.75,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      },
+      "improved": {
+        "titles": [
+          "Q3 platform architecture notes",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": true,
+        "faithfulness_word_overlap_proxy": 0.0,
+        "answer_relevancy_word_overlap_proxy": 0.125,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      }
+    },
+    {
+      "question": "Which vendor signed a contract for the onboarding checklist?",
+      "expected_titles": [],
+      "kind": "missing",
+      "baseline": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": false,
+        "faithfulness_word_overlap_proxy": 0.8333333333333334,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      },
+      "improved": {
+        "titles": [
+          "Customer onboarding decision log",
+          "Support operations weekly sync",
+          "Responsible AI review checklist"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": false,
+        "faithfulness_word_overlap_proxy": 0.7375,
+        "answer_relevancy_word_overlap_proxy": 0.5,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      }
+    },
+    {
+      "question": "Which date was the migration runbook approved?",
+      "expected_titles": [],
+      "kind": "missing",
+      "baseline": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Atlas AI Pilot — Retrospective",
+          "Q3 platform architecture notes",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": false,
+        "faithfulness_word_overlap_proxy": 0.8378378378378378,
+        "answer_relevancy_word_overlap_proxy": 0.7142857142857143,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      },
+      "improved": {
+        "titles": [
+          "Knowledge migration runbook",
+          "Q3 platform architecture notes",
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B",
+          "Atlas AI Pilot — Retrospective"
+        ],
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "missing_question_returned_context": true,
+        "missing_question_abstained": true,
+        "faithfulness_word_overlap_proxy": 0.0,
+        "answer_relevancy_word_overlap_proxy": 0.14285714285714285,
+        "context_relevancy_proxy": null,
+        "citation_accuracy_proxy": null
+      }
+    },
+    {
+      "question": "What do the two cutover memos say about the release date?",
+      "expected_titles": [
+        "Evaluation cutover memo A",
+        "Evaluation cutover memo B"
+      ],
+      "kind": "contradiction",
+      "baseline": {
+        "titles": [
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B",
+          "Atlas AI Pilot — Retrospective",
+          "Atlas model evaluation results",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.7721518987341772,
+        "answer_relevancy_word_overlap_proxy": 0.4444444444444444,
+        "context_relevancy_proxy": 0.4,
+        "citation_accuracy_proxy": 0.4
+      },
+      "improved": {
+        "titles": [
+          "Evaluation cutover memo A",
+          "Evaluation cutover memo B",
+          "Atlas model evaluation results",
+          "Responsible AI review checklist",
+          "Q3 platform architecture notes"
+        ],
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1,
+        "missing_question_returned_context": null,
+        "missing_question_abstained": null,
+        "faithfulness_word_overlap_proxy": 0.3939393939393939,
+        "answer_relevancy_word_overlap_proxy": 0.4444444444444444,
+        "context_relevancy_proxy": 0.4,
+        "citation_accuracy_proxy": 0.4
+      }
+    }
+  ]
+}

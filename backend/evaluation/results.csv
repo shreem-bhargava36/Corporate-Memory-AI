@@ -1,0 +1,103 @@
+question,kind,system,precision_at_k,recall_at_k,reciprocal_rank,hit_at_k,missing_question_returned_context,missing_question_abstained,faithfulness_word_overlap_proxy,answer_relevancy_word_overlap_proxy,context_relevancy_proxy,citation_accuracy_proxy
+Why was the Atlas AI Pilot paused?,factual,baseline,0.2,1.0,1.0,1,,,0.8384615384615385,0.8333333333333334,0.2,0.2
+Why was the Atlas AI Pilot paused?,factual,improved,0.2,1.0,1.0,1,,,0.860655737704918,0.8333333333333334,0.3333333333333333,0.3333333333333333
+What caused retrieval quality to degrade on long policies?,factual,baseline,0.2,1.0,1.0,1,,,0.801980198019802,0.42857142857142855,0.5,0.5
+What caused retrieval quality to degrade on long policies?,factual,improved,0.2,1.0,1.0,1,,,0.801980198019802,0.42857142857142855,0.5,0.5
+Which metadata was missing from Atlas documents?,factual,baseline,0.2,1.0,1.0,1,,,0.860655737704918,0.42857142857142855,0.2,0.2
+Which metadata was missing from Atlas documents?,factual,improved,0.2,1.0,1.0,1,,,0.860655737704918,0.42857142857142855,0.2,0.2
+Why could reviewers not tell whether sources were current?,factual,baseline,0.2,1.0,1.0,1,,,0.8320610687022901,0.8888888888888888,0.2,0.2
+Why could reviewers not tell whether sources were current?,factual,improved,0.2,1.0,1.0,1,,,0.801980198019802,0.8888888888888888,0.2,0.2
+What made it difficult to review AI answers?,factual,baseline,0.2,1.0,1.0,1,,,0.860655737704918,0.6,0.25,0.25
+What made it difficult to review AI answers?,factual,improved,0.2,1.0,1.0,1,,,0.860655737704918,0.6,0.25,0.25
+What should be done before launching another pilot?,factual,baseline,0.2,1.0,1.0,1,,,0.860655737704918,0.2857142857142857,0.2,0.2
+What should be done before launching another pilot?,factual,improved,0.2,1.0,1.0,1,,,0.8314606741573034,0.2857142857142857,0.2,0.2
+Which questions were answered more consistently in the Atlas evaluation?,factual,baseline,0.2,1.0,1.0,1,,,0.8320610687022901,0.8888888888888888,0.2,0.2
+Which questions were answered more consistently in the Atlas evaluation?,factual,improved,0.2,1.0,1.0,1,,,0.801980198019802,0.8888888888888888,0.3333333333333333,0.3333333333333333
+What caused unsupported answers in the evaluation?,factual,baseline,0.2,1.0,1.0,1,,,0.8384615384615385,0.6666666666666666,0.2,0.2
+What caused unsupported answers in the evaluation?,factual,improved,0.2,1.0,1.0,1,,,0.801980198019802,0.6666666666666666,0.5,0.5
+How should retrieval and answer quality be evaluated?,factual,baseline,0.2,1.0,1.0,1,,,0.860655737704918,0.5714285714285714,0.2,0.2
+How should retrieval and answer quality be evaluated?,factual,improved,0.2,1.0,1.0,1,,,0.801980198019802,0.5714285714285714,0.5,0.5
+When should access not be expanded?,factual,baseline,0.2,1.0,1.0,1,,,0.8320610687022901,0.6,0.2,0.2
+When should access not be expanded?,factual,improved,0.2,1.0,1.0,1,,,0.6956521739130435,0.6,0.25,0.25
+What should reviewers check about citations?,factual,baseline,0.2,1.0,1.0,1,,,0.801980198019802,0.5,0.5,0.5
+What should reviewers check about citations?,factual,improved,0.2,1.0,1.0,1,,,0.801980198019802,0.5,0.5,0.5
+How should retrieved documents be treated?,factual,baseline,0.2,1.0,1.0,1,,,0.860655737704918,0.4,0.3333333333333333,0.3333333333333333
+How should retrieved documents be treated?,factual,improved,0.2,1.0,1.0,1,,,0.6458333333333334,0.4,0.3333333333333333,0.3333333333333333
+What should the assistant say when evidence is insufficient?,factual,baseline,0.2,1.0,1.0,1,,,0.860655737704918,0.75,0.2,0.2
+What should the assistant say when evidence is insufficient?,factual,improved,0.2,1.0,1.0,1,,,0.6458333333333334,0.625,0.5,0.5
+When is human review required?,factual,baseline,0.2,1.0,1.0,1,,,0.860655737704918,0.75,0.2,0.2
+When is human review required?,factual,improved,0.2,1.0,1.0,1,,,0.6458333333333334,0.75,0.3333333333333333,0.3333333333333333
+What should be recorded about model mode?,factual,baseline,0.2,1.0,1.0,1,,,0.8269230769230769,0.6666666666666666,0.3333333333333333,0.3333333333333333
+What should be recorded about model mode?,factual,improved,0.2,1.0,1.0,1,,,0.8085106382978723,0.5,0.3333333333333333,0.3333333333333333
+What source information should be displayed?,factual,baseline,0.2,1.0,0.5,1,,,0.8611111111111112,0.2,0.3333333333333333,0.3333333333333333
+What source information should be displayed?,factual,improved,0.2,1.0,0.5,1,,,0.0,0.0,0.3333333333333333,0.3333333333333333
+What decision did sales and implementation make?,factual,baseline,0.2,1.0,1.0,1,,,0.8384615384615385,0.7142857142857143,0.2,0.2
+What decision did sales and implementation make?,factual,improved,0.2,1.0,1.0,1,,,0.6428571428571429,0.5714285714285714,1.0,1.0
+Why was a shared intake checklist adopted?,factual,baseline,0.2,1.0,1.0,1,,,0.8333333333333334,0.8333333333333334,0.2,0.2
+Why was a shared intake checklist adopted?,factual,improved,0.2,1.0,1.0,1,,,0.7375,0.8333333333333334,0.2,0.2
+Who should be named for each setup item?,factual,baseline,0.2,1.0,1.0,1,,,0.8114754098360656,0.7142857142857143,0.2,0.2
+Who should be named for each setup item?,factual,improved,0.2,1.0,1.0,1,,,0.7375,0.7142857142857143,0.25,0.25
+When should the checklist be revisited?,factual,baseline,0.2,1.0,0.25,1,,,0.8373983739837398,0.6,0.2,0.2
+When should the checklist be revisited?,factual,improved,0.2,1.0,1.0,1,,,0.0,0.2,0.3333333333333333,0.3333333333333333
+What did the follow-up review find?,factual,baseline,0.2,1.0,0.5,1,,,0.8384615384615385,0.6666666666666666,0.2,0.2
+What did the follow-up review find?,factual,improved,0.2,1.0,1.0,1,,,0.6428571428571429,0.5,0.3333333333333333,0.3333333333333333
+What caused onboarding delays before kickoff?,factual,baseline,0.2,1.0,1.0,1,,,0.8559322033898306,0.6666666666666666,0.2,0.2
+What caused onboarding delays before kickoff?,factual,improved,0.2,1.0,1.0,1,,,0.631578947368421,0.6666666666666666,0.2,0.2
+What did the team agree to record in the shared tracker?,factual,baseline,0.2,1.0,1.0,1,,,0.8333333333333334,0.75,0.2,0.2
+What did the team agree to record in the shared tracker?,factual,improved,0.2,1.0,1.0,1,,,0.8037383177570093,0.75,0.2,0.2
+How did the checklist affect setup questions?,factual,baseline,0.2,1.0,1.0,1,,,0.8333333333333334,0.7142857142857143,0.2,0.2
+How did the checklist affect setup questions?,factual,improved,0.2,1.0,1.0,1,,,0.7375,0.5714285714285714,0.25,0.25
+What ownership action was agreed in the weekly sync?,factual,baseline,0.2,1.0,1.0,1,,,0.84,0.75,0.2,0.2
+What ownership action was agreed in the weekly sync?,factual,improved,0.2,1.0,1.0,1,,,0.75,0.75,0.3333333333333333,0.3333333333333333
+What must each migrated service have before cutover?,factual,baseline,0.2,1.0,1.0,1,,,0.8449612403100775,0.875,0.2,0.2
+What must each migrated service have before cutover?,factual,improved,0.2,1.0,1.0,1,,,0.6415094339622641,0.875,0.2,0.2
+What is included in the new service templates?,factual,baseline,0.2,1.0,1.0,1,,,0.8449612403100775,0.5,0.2,0.2
+What is included in the new service templates?,factual,improved,0.2,1.0,1.0,1,,,0.6415094339622641,0.5,1.0,1.0
+What initially lagged migration progress?,factual,baseline,0.2,1.0,1.0,1,,,0.7361111111111112,0.8,0.5,0.5
+What initially lagged migration progress?,factual,improved,0.2,1.0,1.0,1,,,0.6415094339622641,0.8,0.5,0.5
+Which project requires tested rollback plans?,factual,baseline,0.2,1.0,1.0,1,,,0.7941176470588235,0.5,0.25,0.25
+Which project requires tested rollback plans?,factual,improved,0.2,1.0,1.0,1,,,0.6415094339622641,0.3333333333333333,0.25,0.25
+What did the platform team agree about service ownership?,factual,baseline,0.2,1.0,1.0,1,,,0.8449612403100775,0.7777777777777778,0.2,0.2
+What did the platform team agree about service ownership?,factual,improved,0.2,1.0,1.0,1,,,0.8125,0.6666666666666666,0.2,0.2
+Which metadata should the migration runbook capture?,factual,baseline,0.2,1.0,1.0,1,,,0.8378378378378378,0.5714285714285714,0.2,0.2
+Which metadata should the migration runbook capture?,factual,improved,0.2,1.0,1.0,1,,,0.7361111111111112,0.5714285714285714,0.25,0.25
+How should runbook sections be organized?,factual,baseline,0.2,1.0,1.0,1,,,0.8347107438016529,0.4,0.25,0.25
+How should runbook sections be organized?,factual,improved,0.2,1.0,1.0,1,,,0.5777777777777777,0.4,0.25,0.25
+What should be validated after migration?,factual,baseline,0.2,1.0,1.0,1,,,0.8362068965517241,0.4,0.25,0.25
+What should be validated after migration?,factual,improved,0.2,1.0,1.0,1,,,0.5777777777777777,0.4,0.25,0.25
+Where should rollback steps be kept?,factual,baseline,0.2,1.0,0.5,1,,,0.7361111111111112,0.4,0.5,0.5
+Where should rollback steps be kept?,factual,improved,0.2,1.0,0.5,1,,,0.7361111111111112,0.4,0.5,0.5
+Why was knowledge discovery difficult for Northstar?,factual,baseline,0.2,1.0,1.0,1,,,0.848,0.8571428571428571,0.2,0.2
+Why was knowledge discovery difficult for Northstar?,factual,improved,0.2,1.0,1.0,1,,,0.8125,0.8571428571428571,0.3333333333333333,0.3333333333333333
+What improved Northstar knowledge discovery?,factual,baseline,0.2,1.0,1.0,1,,,0.8448275862068966,0.8,0.3333333333333333,0.3333333333333333
+What improved Northstar knowledge discovery?,factual,improved,0.2,1.0,1.0,1,,,0.6226415094339622,0.8,0.3333333333333333,0.3333333333333333
+What should teams track to identify gaps?,factual,baseline,0.2,1.0,1.0,1,,,0.6226415094339622,0.5,1.0,1.0
+What should teams track to identify gaps?,factual,improved,0.2,1.0,1.0,1,,,0.6226415094339622,0.5,1.0,1.0
+What lesson did Northstar record about tags?,factual,baseline,0.2,1.0,1.0,1,,,0.8461538461538461,0.7142857142857143,0.2,0.2
+What lesson did Northstar record about tags?,factual,improved,0.2,1.0,1.0,1,,,0.6226415094339622,0.42857142857142855,0.2,0.2
+What lessons did the Atlas retrospective and evaluation agree on?,synthesis,baseline,0.4,1.0,1.0,1,,,0.8384615384615385,0.6666666666666666,0.4,0.4
+What lessons did the Atlas retrospective and evaluation agree on?,synthesis,improved,0.4,1.0,1.0,1,,,0.801980198019802,0.6666666666666666,0.6666666666666666,0.6666666666666666
+How did the onboarding decision and weekly sync address handoff problems?,synthesis,baseline,0.4,1.0,1.0,1,,,0.8333333333333334,0.7272727272727273,0.4,0.4
+How did the onboarding decision and weekly sync address handoff problems?,synthesis,improved,0.4,1.0,1.0,1,,,0.631578947368421,0.5454545454545454,1.0,1.0
+How do the platform notes and migration runbook handle rollback?,synthesis,baseline,0.4,1.0,1.0,1,,,0.7941176470588235,0.7777777777777778,0.4,0.4
+How do the platform notes and migration runbook handle rollback?,synthesis,improved,0.4,1.0,1.0,1,,,0.7361111111111112,0.7777777777777778,0.4,0.4
+Which records support the recommendation to show source citations?,citation,baseline,0.6,1.0,1.0,1,,,0.8347107438016529,0.5,0.6,0.6
+Which records support the recommendation to show source citations?,citation,improved,0.6,1.0,1.0,1,,,0.801980198019802,0.5,0.75,0.75
+Which projects mention metadata improvements?,relationship,baseline,0.4,0.6666666666666666,1.0,1,,,0.8125,0.2,1.0,1.0
+Which projects mention metadata improvements?,relationship,improved,0.4,0.6666666666666666,1.0,1,,,0.0,0.0,1.0,1.0
+What decision was recorded about the onboarding checklist and why?,decision,baseline,0.4,1.0,1.0,1,,,0.8333333333333334,0.6,0.4,0.4
+What decision was recorded about the onboarding checklist and why?,decision,improved,0.4,1.0,1.0,1,,,0.7375,0.6,0.4,0.4
+What does the Q3 architecture note say about cutover requirements?,date,baseline,0.2,1.0,1.0,1,,,0.8055555555555556,0.4444444444444444,0.2,0.2
+What does the Q3 architecture note say about cutover requirements?,date,improved,0.2,1.0,1.0,1,,,0.6415094339622641,0.3333333333333333,0.2,0.2
+What date did the Atlas pilot officially launch?,missing,baseline,,,,,True,False,0.8347107438016529,0.625,,
+What date did the Atlas pilot officially launch?,missing,improved,,,,,True,True,0.0,0.125,,
+Who was the named individual responsible for Northstar?,missing,baseline,,,,,True,False,0.8333333333333334,0.5,,
+Who was the named individual responsible for Northstar?,missing,improved,,,,,True,True,0.0,0.125,,
+What was the exact budget for Platform Modernization?,missing,baseline,,,,,True,False,0.8492063492063492,0.75,,
+What was the exact budget for Platform Modernization?,missing,improved,,,,,True,True,0.0,0.125,,
+Which vendor signed a contract for the onboarding checklist?,missing,baseline,,,,,True,False,0.8333333333333334,0.5,,
+Which vendor signed a contract for the onboarding checklist?,missing,improved,,,,,True,False,0.7375,0.5,,
+Which date was the migration runbook approved?,missing,baseline,,,,,True,False,0.8378378378378378,0.7142857142857143,,
+Which date was the migration runbook approved?,missing,improved,,,,,True,True,0.0,0.14285714285714285,,
+What do the two cutover memos say about the release date?,contradiction,baseline,0.4,1.0,1.0,1,,,0.7721518987341772,0.4444444444444444,0.4,0.4
+What do the two cutover memos say about the release date?,contradiction,improved,0.4,1.0,1.0,1,,,0.3939393939393939,0.4444444444444444,0.4,0.4

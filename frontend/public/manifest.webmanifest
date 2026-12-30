@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Corporate Memory AI",
+  "short_name": "Memory AI",
+  "description": "Search company knowledge, preserve project memory, and get AI answers connected to source evidence.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090e1a",
+  "theme_color": "#090e1a",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "/icons/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
